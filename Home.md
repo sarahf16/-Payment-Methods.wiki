@@ -17,4 +17,5 @@ You create a Click to Pay payment profile or add a card to your profile when you
 ---|---
 |Click to Pay| Yes|
 
-[Support Email](mailto@support@example.com)
+[Click to Pay](https://www.mastercard.co.uk/en-gb/personal/ways-to-pay/click-to-pay.html)
+
