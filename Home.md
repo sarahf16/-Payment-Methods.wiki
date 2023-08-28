@@ -1,12 +1,18 @@
-Welcome to the -Payment-Methods wiki!
-How do you sign up for Click to Pay?
+# Welcome to the -Payment-Methods wiki!
+
+## Click to Pay
+
+### How to sign up for Click to Pay
+
 You create a Click to Pay payment profile or add a card to your profile when you visit a card issuer’s website or carry out a transaction on a merchant’s website.
 
-A test of the sign-up process on the Mastercard website looked like this:
+1. Enter your email address (which becomes your Click to Pay user ID).
+2. Type in your mobile phone number.
+3. Add your card number, expiration date and security code.
+4. Put in your billing address.
+5. Six-digit verification code is generated.
+7. Your profile is complete.
 
-Enter your email address (which becomes your Click to Pay user ID).
-Type in your mobile phone number.
-Add your card number, expiration date and security code.
-Put in your billing address.
-Six-digit verification code is generated.
-Your profile is complete.
+|Payment Method|Available?|
+---|---
+|Click to Pay| Yes|
