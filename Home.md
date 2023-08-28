@@ -16,3 +16,5 @@ You create a Click to Pay payment profile or add a card to your profile when you
 |Payment Method|Available?|
 ---|---
 |Click to Pay| Yes|
+
+[Support Email](mailto@support@example.com)
