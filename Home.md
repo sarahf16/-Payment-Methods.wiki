@@ -1,3 +1,7 @@
+### Table of Contents
+
+1. [Click to Pay](#Click-to-Pay)
+
 # Welcome to the -Payment-Methods wiki!
 
 ## Click to Pay
@@ -19,3 +23,5 @@ You create a Click to Pay payment profile or add a card to your profile when you
 
 [Click to Pay](https://www.mastercard.co.uk/en-gb/personal/ways-to-pay/click-to-pay.html)
 
+<div align='left'>
+        <a href=https://www.youtube.com/watch?v=cddIwq2k-l0>
